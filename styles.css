@@ -1,0 +1,153 @@
+.container{
+   width: 800px;
+   margin-left:auto;
+   margin-right:auto;
+}
+
+
+
+
+
+
+    p{
+        color: brown;
+        font-size: 20px;
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        text-transform:none;
+        text-align:center;
+        
+    }
+
+    #my_name{
+      color:rgb(1, 21, 88);
+      font-size: 20px;
+      font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      text-align:center;
+      
+      padding: 20px 10px 15px 15px;
+      margin: 40px;
+      
+    }
+    .projects{
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(158px,1fr));
+      gap: 10px;
+    }
+
+    .projects{
+        color:brown;
+        font-size: large;
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        text-transform:none;
+        text-align:center;
+      
+        align-items: center;
+        border: 1px solid black;
+        border-radius: 20px;
+        padding: 16px;
+
+    }
+ a:link{
+    color:rgb(176, 34, 34);
+    text-decoration:underline;
+    border: 2px solid chocolate;
+    display:inline;
+ }   
+
+ a:visited{
+    color:brown;
+    text-decoration: none;
+ }
+
+ a:hover{
+    color:brown;
+    font-size: 50px;
+    text-decoration: wavy;
+ }
+ 
+.my_photo{
+   width: 200px;
+   height: 200px;
+   border-radius:100px ;
+   margin:auto;
+   display: block;
+   
+} 
+
+ 
+ .hobbies {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.hobbies h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.hobby-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap; 
+}
+
+.hobby {
+  background: #FFF8E1;
+  padding: 20px;
+  border-radius: 12px;
+  width: 120px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.hobby:hover {
+  transform: scale(1.05); 
+}
+
+.hobby .icon {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.hobby p {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+
+
+
+ .favorites {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.favorites h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.favorites ul {
+  list-style: none; 
+  padding: 0;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.favorites li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #fdfdfd;
+  border: 3px solid #eee;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.favorites .icon {
+  font-size: 20px;
+}
+
